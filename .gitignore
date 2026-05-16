@@ -1,0 +1,5 @@
+node_modules/
+.env
+.DS_Store
+*.class
+servlet-program_exercise-2/src/main/webapp/WEB-INF/classes/
